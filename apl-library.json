@@ -1,0 +1,20 @@
+{
+  "name": "esbonio",
+  "package": "esbonio",
+  "version": "1.0.0",
+  "title": "مكتبة esbonio — مكتبة esbonio للغة APL للغة APL",
+  "description": "مكتبة esbonio للغة APL. كلمات عربية للغة APL تلف حزمة esbonio.",
+  "entry": "esbonio_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "esbonio"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "esbonio"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-esbonio"
+}
